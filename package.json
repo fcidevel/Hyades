@@ -2,7 +2,7 @@
   "name": "hyades",
   "version": "1.0.0",
   "private": true,
-  "author": "JordacheWD",
+  "author": "FCI Devel",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

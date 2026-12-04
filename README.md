@@ -2,7 +2,7 @@
 
 _AI-Powered Image Editing and Asset Optimization Tool_
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://hyades.jwd-apps.com)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://hyades.fcidevel.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)](https://www.typescriptlang.org/)
 [![Secret scan](https://github.com/fcidevel/Hyades/actions/workflows/gitleaks.yml/badge.svg?branch=main)](https://github.com/fcidevel/Hyades/actions/workflows/gitleaks.yml)
